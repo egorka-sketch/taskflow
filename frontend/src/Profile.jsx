@@ -3,8 +3,7 @@ import { useNavigate } from 'react-router-dom';
 export default function Profile() {
     const navigate = useNavigate();
 
-    // В реальном приложении данные берутся из localStorage или контекста после логина
-    // Для лабы можно сделать заглушку или вытянуть данные последнего вошедшего
+
     const user = {
         name: "Егор",
         login: "egorka",
@@ -13,7 +12,7 @@ export default function Profile() {
     };
 
     const handleLogout = () => {
-        // Очистка данных (если были) и выход
+
         navigate('/');
     };
 

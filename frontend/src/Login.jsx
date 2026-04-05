@@ -18,7 +18,7 @@ export default function Login() {
                 password: password
             });
             console.log('Успешный вход:', response.data);
-            navigate('/tasks'); // Перекидываем на список задач
+            navigate('/tasks');
         } catch (err) {
             setError('Неверный логин или пароль');
         }

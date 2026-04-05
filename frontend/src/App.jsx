@@ -3,8 +3,8 @@ import Login from './Login';
 import Register from './Register';
 import TaskList from './TaskList';
 import CreateTask from './CreateTask';
-import TaskView from './TaskView'; // Новый импорт
-import Profile from './Profile';   // Новый импорт
+import TaskView from './TaskView';
+import Profile from './Profile';
 
 function App() {
     return (

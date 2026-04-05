@@ -18,10 +18,10 @@ export default function Register() {
                 login: login,
                 password: password,
                 name: name,
-                email: login + "@example.com", // Пока ставим заглушку для почты
+                email: login + "@example.com",
                 role: "user"
             });
-            // Если успешно, кидаем на страницу логина
+
             navigate('/');
         } catch (err) {
             setError('Ошибка при регистрации. Возможно, логин уже занят.');

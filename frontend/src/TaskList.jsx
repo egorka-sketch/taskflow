@@ -6,7 +6,7 @@ export default function TaskList() {
     const [tasks, setTasks] = useState([]);
     const [loading, setLoading] = useState(true);
 
-    // Загружаем задачи при открытии страницы
+
     useEffect(() => {
         const fetchTasks = async () => {
             try {

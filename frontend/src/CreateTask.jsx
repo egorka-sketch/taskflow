@@ -18,7 +18,7 @@ export default function CreateTask() {
                 due_date: dueDate,
                 priority
             });
-            // После создания возвращаемся к списку
+
             navigate('/tasks');
         } catch (err) {
             console.error('Ошибка при создании задачи:', err);
